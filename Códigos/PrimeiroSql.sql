@@ -2,7 +2,7 @@
 -- Grupo KodeForge
 -- Versão 5.0
 -- Data 10/12/2026
-
+-- Material usado Apenas para estudo qualquer informação é totalmente falsa!
 
 -- create, Criação de Tabelas
 CREATE TABLE ADMINISTRADOR (
