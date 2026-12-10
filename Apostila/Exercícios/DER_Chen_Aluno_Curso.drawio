@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="DER" id="der2">
+    <mxGraphModel dx="2113" dy="858" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nome" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontStyle=0;" value="Nome" vertex="1">
+          <mxGeometry height="36" width="80" x="5" y="17" as="geometry" />
+        </mxCell>
+        <mxCell id="dn" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontStyle=0;" value="Data de Nascimento" vertex="1">
+          <mxGeometry height="36" width="124" x="-2" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontStyle=0;" value="Endereço" vertex="1">
+          <mxGeometry height="36" width="80" x="5" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="aluno" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="ALUNO" vertex="1">
+          <mxGeometry height="40" width="80" x="150" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="tem1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="TEM" vertex="1">
+          <mxGeometry height="56" width="90" x="264" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="notas" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="NOTAS" vertex="1">
+          <mxGeometry height="40" width="80" x="422" y="67" as="geometry" />
+        </mxCell>
+        <mxCell id="tem2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="TEM" vertex="1">
+          <mxGeometry height="56" width="90" x="144" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="mat" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="MATRICULA" vertex="1">
+          <mxGeometry height="40" width="80" x="294" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="pert" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="PERTENCE" vertex="1">
+          <mxGeometry height="56" width="100" x="283" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="curso" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="CURSO" vertex="1">
+          <mxGeometry height="40" width="80" x="294" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="descc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontStyle=0;" value="Descrição" vertex="1">
+          <mxGeometry height="36" width="80" x="186" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="port" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontStyle=0;" value="Portaria" vertex="1">
+          <mxGeometry height="36" width="80" x="190" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="possui" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="POSSUI" vertex="1">
+          <mxGeometry height="56" width="90" x="417" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="disc" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="DISCIPLINAS" vertex="1">
+          <mxGeometry height="40" width="90" x="540" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="descd" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontStyle=0;" value="Descrição" vertex="1">
+          <mxGeometry height="36" width="80" x="493" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ement" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontStyle=0;" value="Ementa" vertex="1">
+          <mxGeometry height="36" width="80" x="588" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="nome" style="endArrow=none;html=1;strokeColor=#000000;" target="aluno">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="dn" style="endArrow=none;html=1;strokeColor=#000000;" target="aluno">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="end" style="endArrow=none;html=1;strokeColor=#000000;" target="aluno">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="aluno" style="endArrow=none;html=1;strokeColor=#000000;" target="tem1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="tem1" style="endArrow=none;html=1;strokeColor=#000000;" target="notas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="aluno" style="endArrow=none;html=1;strokeColor=#000000;" target="tem2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="tem2" style="endArrow=none;html=1;strokeColor=#000000;" target="mat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="mat" style="endArrow=none;html=1;strokeColor=#000000;" target="pert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="pert" style="endArrow=none;html=1;strokeColor=#000000;" target="curso">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="curso" style="endArrow=none;html=1;strokeColor=#000000;" target="possui">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="possui" style="endArrow=none;html=1;strokeColor=#000000;" target="disc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="descc" style="endArrow=none;html=1;strokeColor=#000000;" target="curso">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="port" style="endArrow=none;html=1;strokeColor=#000000;" target="curso">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="descd" style="endArrow=none;html=1;strokeColor=#000000;" target="disc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="ement" style="endArrow=none;html=1;strokeColor=#000000;" target="disc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
