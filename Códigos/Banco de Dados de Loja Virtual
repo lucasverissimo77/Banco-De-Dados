@@ -1,0 +1,81 @@
+-- Feito Por Lucas Verissimo
+-- Grupo KodeForge
+-- Versão 1.0
+-- Data 14/12/2026
+-- Material usado Apenas para estudo qualquer informação é totalmente falsa!
+
+-- Usar o banco de dados que foi criado
+
+DROP DATABASE IF EXISTS lojaVirtual;
+CREATE DATABASE lojaVirtual;
+USE lojaVirtual;
+
+-- Create
+
+CREATE TABLE departamentos (
+	id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    descricao TEXT
+);
+
+CREATE TABLE produtos (
+	id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    preco DECIMAL(10,2) NOT NULL,
+    quantidade INTEGER NOT NULL,
+    id_departamento INTEGER,
+    FOREIGN KEY (id_departamento) REFERENCES departamentos (id)
+);
+
+CREATE TABLE clientes (
+	id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(150),
+    cidade VARCHAR(100)
+);
+
+CREATE TABLE vendas (
+	id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_cliente INTEGER,
+    FOREIGN KEY (id_cliente) REFERENCES clientes (id),
+    data_venda DATE NOT NULL,
+    valor_total DECIMAL (10,2) NOT NULL
+);
+
+-- Inserts
+
+INSERT INTO departamentos (nome, descricao) VALUES ('Informática', 'Área de informática');
+INSERT INTO departamentos (nome, descricao) VALUES ('Eletrônicos', 'Área de Eletrônicos');
+INSERT INTO departamentos (nome, descricao) VALUES ('Escritório', 'Área de Escritório');
+INSERT INTO departamentos (nome, descricao) VALUES ('Vestuário', 'Área do Vestuário');
+INSERT INTO departamentos (nome, descricao) VALUES ('Móveis', 'Área de Móveis');
+
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('Placa de Vídeo', 1500.00, 5, 1);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('Monitor Gamer', 599.99, 2000, 1);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('PS5', 5499.99, 10000, 2);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('XERECS', 0.00, 1000, 2);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('Mesa de Escritório', 399.99, 100, 3);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('Decoração Escritório', 99.99, 5, 3);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('Camisa Insider', 60.00, 254, 4);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('Shorts Insider', 60.00, 142, 4);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('Mesa', 500.00, 10, 5);
+INSERT INTO produtos (nome, preco, quantidade, id_departamento) VALUES ('Sofá', 6500.00, 913, 5);
+
+INSERT INTO clientes (nome, email, cidade) VALUES ('João', 'joao@gmail.com', 'São Paulo');
+INSERT INTO clientes (nome, email, cidade) VALUES ('Yuri', 'yuri@gmail.com', 'Bahia');
+INSERT INTO clientes (nome, email, cidade) VALUES ('Maru', 'mariu@gmail.com', 'São Paulo');
+INSERT INTO clientes (nome, email, cidade) VALUES ('Maria', 'maria@gmail.com', 'São Paulo');
+INSERT INTO clientes (nome, email, cidade) VALUES ('Alicia', 'al7cia@gmail.com', 'Rio de Janeiro');
+
+INSERT INTO vendas (id_cliente, data_venda, valor_total) VALUES (1, '2026-06-12', 599.99);
+INSERT INTO vendas (id_cliente, data_venda, valor_total) VALUES (1, '2026-06-15', 1500.00);
+INSERT INTO vendas (id_cliente, data_venda, valor_total) VALUES (3, '2026-10-01', 6500.00);
+INSERT INTO vendas (id_cliente, data_venda, valor_total) VALUES (2, '2026-02-12', 60.00);
+INSERT INTO vendas (id_cliente, data_venda, valor_total) VALUES (5, '2026-04-12', 500.00);
+
+-- SELECT
+SELECT * FROM departamentos;
+SELECT * FROM produtos;
+SELECT * FROM clientes;
+SELECT * FROM vendas
+ORDER BY id_cliente ASC;
